@@ -55,7 +55,7 @@ p{margin:0 0 1em}
 .hero p.lead{font-size:1.15rem;max-width:34em;opacity:.85}
 .hero-actions{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.8rem}
 .hero .btn-ghost{color:#F6F1E7}
-.ledger{background:var(--card);color:var(--ink);border-radius:var(--radius);padding:1.4rem 1.5rem;transform:rotate(1.6deg);box-shadow:8px 8px 0 var(--saffron);border:2px solid #fff}
+.ledger{background:var(--card);color:var(--ink);border-radius:var(--radius);padding:1.4rem 1.5rem;transform:none;box-shadow:8px 8px 0 var(--saffron);border:2px solid #fff}
 .ledger h4{font-family:var(--sans);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:.8rem}
 .ledger-row{display:flex;justify-content:space-between;align-items:baseline;padding:.55rem 0;border-bottom:1px dashed var(--line)}
 .ledger-row:last-child{border:0}
